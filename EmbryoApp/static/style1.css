@@ -1,0 +1,77 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Form styling */
+body {
+    font-family: Georgia, serif;
+    background: #E0DCDC url('../images/img01.gif') repeat-x top left;
+    color: #5C5B5B;
+    font-size: 11.5pt;
+    line-height: 1.75em;
+}
+
+#wrapper {
+    width: 400px;
+    margin: 50px auto;
+    background: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #D4D4D4;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.25em;
+    color: #2C2B2B;
+    margin-bottom: 20px;
+}
+
+form p {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D4D4D4;
+    border-radius: 3px;
+    font-size: 1em;
+    color: #2C2B2B;
+}
+
+button[type="submit"] {
+    background: #2FACAC;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    font-size: 1em;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+}
+
+button[type="submit"]:hover {
+    background: #0F8C8C;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    #wrapper {
+        width: 90%;
+    }
+}

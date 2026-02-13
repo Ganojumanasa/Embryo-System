@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You</title>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Georgia, serif;
+        }
+
+        #header {
+            background: linear-gradient(to right, #a00000, #d00000);
+            padding: 20px;
+            text-align: center;
+            color: yellow;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        #menu {
+            background: darkred;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        #menu a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            padding: 10px 15px;
+            display: inline-block;
+        }
+
+        .container-box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 50%;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        h2 {
+            color: #28a745;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="header">
+        Embryo Classification using Microscopic Images
+    </div>
+
+    <div id="menu">
+        <a href="{% url 'LoadDataset' %}">Load & Process Dataset</a>
+        <!--<a href="{% url 'TrainCNN' %}">Train MobileNet CNN Algorithm</a>-->
+        <a href="{% url 'UploadFile' %}">Embryo Classification</a>
+        <a href="{% url 'feedback' %}">Feedback</a>
+        <a href="{% url 'index' %}">Logout</a>
+    </div>
+
+    <div class="container-box">
+        <h2>Thank you for your feedback!</h2>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Status</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <div id="logo">
+                <center><font size="4" color="yellow">Embryo Classification using Microscopic Images</font></center>
+            </div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <div id="menu">
+            <ul><center>
+                <li><a href="{% url 'LoadDataset' %}">Load & Process Dataset</a></li>
+                <!--<li><a href="{% url 'TrainCNN' %}">Train MobileNet CNN Algorithm</a></li>-->
+                <li><a href="{% url 'UploadFile' %}">Embryo Classification</a></li>
+                <li><a href="{% url 'feedback' %}">feedback</a></li>
+                <li><a href="{% url 'index' %}">Logout</a></li>        
+            </center></ul>
+            <br class="clearfix" />
+        </div>
+
+        <div class="container">
+            <h2>Upload Status</h2>
+            <p><strong>Name:</strong> {{ user_name }}</p>
+            <p><strong>Message:</strong> {{ message }}</p>
+            <p><strong>Result:</strong> {{ result }}</p>
+
+        </div>
+
+        <script>
+            // Voice Alert
+            let speech = new SpeechSynthesisUtterance("{{ user_name }}, your embryo classification result is {{ result }}.");
+            speech.lang = "en-US"; // Change to "te-IN" for Telugu
+            speech.rate = 1;
+            speechSynthesis.speak(speech);
+        </script>
+    </div>
+</body>
+</html>
